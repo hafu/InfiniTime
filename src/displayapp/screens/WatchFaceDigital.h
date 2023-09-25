@@ -51,6 +51,7 @@ namespace Pinetime {
         Utility::DirtyValue<std::optional<Pinetime::Controllers::SimpleWeatherService::CurrentWeather>> currentWeather {};
 
         Utility::DirtyValue<std::chrono::time_point<std::chrono::system_clock, std::chrono::days>> currentDate;
+        Utility::DirtyValue<Controllers::Settings::ChimesOption> chimeOption {};
 
         lv_obj_t* label_time;
         lv_obj_t* label_time_ampm;
@@ -62,6 +63,7 @@ namespace Pinetime {
         lv_obj_t* notificationIcon;
         lv_obj_t* weatherIcon;
         lv_obj_t* temperature;
+        lv_obj_t* chimeIcon;
 
         Controllers::DateTime& dateTimeController;
         Controllers::NotificationManager& notificationManager;
